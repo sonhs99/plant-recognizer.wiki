@@ -237,3 +237,126 @@
 봄까치꽃//Veronica persica
 
 백합//Lilium longiflorum
+
+
+### no.101-200
+
+라벤더//Lavandula angustifolia
+부활초//Selaginella lepidophylla
+비수리//Lespedeza cuneata
+매듭풀//Kummerowia striata
+여뀌//Persicaria hydropiper
+
+며느리밑씻개//Polygonum senticosum
+속속이풀//Rorippa palustris
+산삼//Panax ginseng
+잔대//Adenophora triphylla var. japonica
+벌개미취//Miyamayomena koraiensis
+
+더덕//Codonopsis lanceolata
+곰취//Ligularia fischeri
+참취//Doellingeria scabra
+감국//Chrysanthemum indicum
+비비추//Hosta longipes
+
+상사화//Lycoris squamigera
+석산//Lycoris radiata
+아마릴리스//Amaryllis belladonna
+문주란//Crinum asiaticum
+흰꽃나도사프란//Zephyranthes candida
+
+파피라케우스수선//Narcissus papyraceus
+깨꽃//Salvia splendens
+스칼렛세이지//Salvia coccinea
+불로화//Ageratum houstonianum
+단삼//Salvia miltiorrhiza
+
+산비탈리아//Sanvitalia procumbens
+토끼발고사리//Phlebodium aureum
+파초일엽//Asplenium antiquum
+스킨답서스//Epipremnum aureum
+파초//Musa basjoo
+
+글라디올러스//Gladiolus gandavensis
+글록시니아//Sinningia speciosa
+베고니아//Begonia grandis
+로벨리아//Lobelia erinus
+아이비제라늄//Pelargonium peltatum
+
+시트로섬//Pelargonium 'citrosum'
+레몬밤//Melissa officinalis
+대화형개//Nepeta sibirica
+아스트란티아//Astrantia major
+람스이어//Stachys byzantina
+
+풀협죽도//Phlox paniculata
+플록스//Phlox stolonifera
+꽃잔디//Phlox subulata
+노루오줌//Astilbe chinensis
+눈개승마//Aruncus dioicus
+
+매발톱//Aquilegia vulgaris
+더글라스아이리스//Iris douglasiana
+성주풀//Dicentra formosa
+코요테브러쉬//Baccharis pilularis
+그레기셀비아//Salvia greggii
+
+시호//Bupleurum falcatum
+담쟁이덩굴//Parthenocissus tricuspidata
+애기똥풀//Chelidonium majus
+폐병풀//Pulmonaria officinalis
+쇠뜨기//Equisetum arvense
+
+돼지풀//Ambrosia artemisiifolia
+사철쑥//Artemisia capillaris
+띠//Imperata cylindrica
+강아지풀//Setaria viridis
+봄망초//Erigeron philadelphicus
+
+털별꽃아재비//Galinsoga quadriradiata
+삼백초//Saururus chinensis
+약모밀//Houttuynia cordata
+오미자//Schisandra chinensis
+하수오//Fallopia multiflora
+
+은방울꽃//Convallaria majalis
+만병초//Rhododendron fauriei
+칡//Pueraria montana var. lobata
+감초//Glycyrrhiza uralensis
+카네이션//Dianthus caryophyllus
+
+꽃기린//Euphorbia milii var. splendens
+대호환//Echinopsis ancistrophora
+장성환//Echinopsis oxygona
+비화옥//Gymnocalycium baldianum
+비모란//Gymnocalycium mihanovichii
+
+기선옥//Matucana madisoniorum
+상추//Lactuca sativa
+틸란드시아//Tillandsia cyanea
+파리지옥//Dionaea muscipula
+파출리//Pogostemon cablin
+
+일랑일랑//Cananga odorata
+튜베로즈//Cananga odorata
+란타나//Lantana camara
+리시안셔스//Eustoma russelianum
+인동덩굴//Lonicera japonica
+
+포인세티아//Euphorbia pulcherrima
+피마자//Ricinus communis
+팔손이//Fatsia japonica
+주목//Taxus baccata
+콜치쿰//Colchicum autumnale
+
+잇꽃//Carthamus tinctorius
+유채//Brassica napus
+보리지//Borago officinalis
+니제르//Guizotia abyssinica
+목향//Saussurea costus
+
+개별꽃//Pseudostellaria heterophylla
+앵초//Primula sieboldii
+금불초//Inula japonica
+칼랑코에//Kalanchoe blossfeldiana
+시클라멘//Cyclamen persicum
